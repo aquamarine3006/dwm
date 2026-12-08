@@ -46,6 +46,22 @@ dwm
 - util.c: utility functions
 - *.diff: applied patches for additional functionality
 
+## Patches
+
+- activetagindicatorbar
+- actualfullscreen
+- adjacenttag-skipvacant
+- alwayscenter
+- backlight
+- cyclelayouts
+- movestack
+- pertag
+- resizehere
+- setborderpx
+- tiledmove
+- unfloatvisible
+- vanitygaps
+
 ## License
 
 MIT/X Consortium License.
