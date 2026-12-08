@@ -1,49 +1,51 @@
-dwm - dynamic window manager
-============================
-dwm is an extremely fast, small, and dynamic window manager for X.
+# dwm
 
-This is a fork of https://git.suckless.org/dwm
+dwm is a dynamic window manager for X. It manages windows in tiled, monocle, and floating layouts. This repository is a patched fork, including enhancements for spacing, layout management, and usability.
 
-Requirements
-------------
-In order to build dwm you need the Xlib header files.
+## Status
 
+Functional, actively developed custom fork.
 
-Installation
-------------
-Edit config.mk to match your local setup (dwm is installed into
-the /usr/local namespace by default).
+## Requirements
 
-Afterwards enter the following command to build and install dwm (if
-necessary as root):
+- GCC
+- GNU Make
+- libX11
+- libXft
+- libXinerama
 
-    make clean install
+## Build
 
+To build dwm, run:
 
-Running dwm
------------
-Add the following line to your .xinitrc to start dwm using startx:
+```sh
+make
+```
 
-    exec dwm
+To install dwm to the system, run:
 
-In order to connect dwm to a specific display, make sure that
-the DISPLAY environment variable is set correctly, e.g.:
+```sh
+make install
+```
 
-    DISPLAY=foo.bar:1 exec dwm
+## Run
 
-(This will start dwm on display :1 of the host foo.bar.)
+dwm can be started by adding `exec dwm` to your `.xinitrc`.
 
-In order to display status info in the bar, you can do something
-like this in your .xinitrc:
+```sh
+dwm
+```
 
-    while xsetroot -name "`date` `uptime | sed 's/.*,//'`"
-    do
-    	sleep 1
-    done &
-    exec dwm
+## Layout
 
+- config.h: settings, keybindings, and rules
+- Makefile: build rules
+- config.mk: build configuration
+- dwm.c: main source code
+- drw.c: drawing routines
+- util.c: utility functions
+- *.diff: applied patches for additional functionality
 
-Configuration
--------------
-The configuration of dwm is done by creating a custom config.h
-and (re)compiling the source code.
+## License
+
+MIT/X Consortium License.
